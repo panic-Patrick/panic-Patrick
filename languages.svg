@@ -16,14 +16,14 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 2.45mb of code in 398 edited files across 45 commits</small>
+                <small>estimation from 2.45mb of code in 399 edited files across 46 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="920" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="526.9726988705639" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="526.9726988705639" y="0" width="384.7313342934616" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="526.9726988705639" y="0" width="384.7313342934616" height="8" fill="#3178c6"/>
                     <rect mask="url(#languages-bar)" x="911.7040331640255" y="0" width="7.42159705041924" height="8" fill="#663399"/>
                     <rect mask="url(#languages-bar)" x="919.1256302144449" y="0" width="0.8743697855551411" height="8" fill="#f1e05a"/>
                 </svg>
@@ -36,7 +36,7 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         TSX
                     </div>
